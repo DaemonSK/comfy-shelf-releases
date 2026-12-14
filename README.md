@@ -1,6 +1,8 @@
 # Comfy Shelf
 
-A fast Windows desktop browser and editor for ComfyUI images and videos. It shows searchable prompts and generation details, and has favorites, tags and collections. Its image and video studios show you exactly what you will save.
+A fast Windows desktop browser and editor for ComfyUI images and videos, and for images made with Forge or AUTOMATIC1111. It shows searchable prompts and generation details, and has favorites, tags and collections. Its image and video studios show you exactly what you will save.
+
+It comes in English, Español, Français, Deutsch, Português (Brasil), 简体中文, 日本語 and Polski, with dark and light themes and a choice of accent colour (Settings › Appearance).
 
 **This repository only holds the downloads.** Each [release](https://github.com/DaemonSK/comfy-shelf-releases/releases) has the program as a zip, a `SHA256SUMS.txt` and the release notes. The source code is not published here.
 
@@ -20,8 +22,8 @@ From version 0.6.1 on, Comfy Shelf updates itself:
 
 - A few seconds after it starts, it asks this repository whether a newer release exists. You can also click **Check for updates** in Settings › Updates.
 - When there is one, an **Update available** button appears at the top. It shows what's new, then downloads the zip and checks its SHA-256 against both the release's `SHA256SUMS.txt` and GitHub's own checksum.
-- **Restart and update** swaps the program files and opens the new version. Your `data` folder and any files you added are left alone. If anything goes wrong, the old version is put back.
-- The previous version is kept, so **Go back** in Settings › Updates returns to it. **Delete kept version** frees the space (about 640 MB).
+- **Restart and update** swaps the program files and opens the new version. Your `data` folder and any files you added are left alone. If anything goes wrong during the swap, the old version is put back.
+- Only the newest version stays on disk. Once the new version has started, the old program files are deleted.
 
 **Coming from 0.6.0 or earlier?** Those versions can't update themselves. Unzip the new version into a new folder, then copy the `data` folder from your old folder into it.
 
